@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+
+# 本地状态文件（运行时生成在 %LOCALAPPDATA%，不应入库）
+known.txt
+activity.log
